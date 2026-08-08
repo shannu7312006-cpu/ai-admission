@@ -1,0 +1,6 @@
+{
+  "name": "AI Admissions Essay Detector",
+  "description": "Sentence-level linguistic AI essay detection engine with statistical feature extraction, evidence-based flagging, evaluation metrics, and comprehensive analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
